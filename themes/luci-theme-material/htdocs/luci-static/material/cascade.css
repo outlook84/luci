@@ -2054,6 +2054,17 @@ textarea,
 	padding: .5rem;
 }
 
+[data-page="admin-statistics-graphs"] [data-name="graphs"] {
+	overflow-x: auto;
+}
+
+[data-page="admin-statistics-graphs"] [data-name="graphs"] img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0 auto;
+}
+
 /* other fix */
 #iwsvg,
 #iwsvg2,
