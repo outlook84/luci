@@ -2065,6 +2065,10 @@ textarea,
 	margin: 0 auto;
 }
 
+:root[data-darkmode="true"] [data-page="admin-statistics-graphs"] [data-plugin] img {
+	filter: invert(100%) hue-rotate(150deg);
+}
+
 /* other fix */
 #iwsvg,
 #iwsvg2,
