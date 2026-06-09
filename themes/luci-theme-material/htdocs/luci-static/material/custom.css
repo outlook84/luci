@@ -256,3 +256,32 @@ input[type="radio"] {
 	vertical-align: middle;
 }
 
+/* ── SVGs & Graphs (Channel Analysis, Bandwidth, Load, etc.) ──────────────── */
+/* The charts are injected via JS as SVGs inside inline-styled container divs. */
+
+/* Dark Mode: Override backgrounds, borders, and black grid lines */
+:root[data-darkmode="true"] #maincontent div[style] {
+	border-color: var(--gray-color-high) !important;
+}
+
+:root[data-darkmode="true"] #maincontent div[style] > svg {
+	background-color: var(--white-color) !important;
+}
+
+:root[data-darkmode="true"] #maincontent div[style] > svg line[style] {
+	stroke: var(--black-color-low) !important;
+}
+
+/* All Modes: Remove the fuzzy/muddy text-shadow from SVG labels and text */
+#maincontent div[style] > svg text {
+	text-shadow: none !important;
+}
+
+/* Light Mode: Override the hardcoded white/light-grey (#eee) text color for labels/channel numbers */
+:root:not([data-darkmode="true"]) #maincontent div[style] > svg text[style*="fill:#eee"],
+:root:not([data-darkmode="true"]) #maincontent div[style] > svg text[style*="fill: #eee"] {
+	fill: var(--black-color-low) !important;
+}
+
+
+
