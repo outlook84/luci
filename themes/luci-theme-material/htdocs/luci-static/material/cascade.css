@@ -3210,7 +3210,13 @@ input[name="nslookup"] {
 }
 
 :root[data-darkmode="true"] .zonebadge-empty {
-	background: repeating-linear-gradient(45deg, rgba(60, 60, 60, .5), rgba(60, 60, 60, .5) 5px, rgba(30, 30, 30, .5) 5px, rgba(30, 30, 30, .5) 10px);
+	color: var(--black-color) !important;
+	background: repeating-linear-gradient(45deg, rgba(56, 70, 90, .75), rgba(56, 70, 90, .75) 5px, rgba(30, 36, 50, .9) 5px, rgba(30, 36, 50, .9) 10px);
+}
+
+:root[data-darkmode="true"] .zonebadge-empty > strong,
+:root[data-darkmode="true"] .zonebadge-empty > em {
+	color: var(--black-color) !important;
 }
 
 :root[data-darkmode="true"] .zonebadge[style],
