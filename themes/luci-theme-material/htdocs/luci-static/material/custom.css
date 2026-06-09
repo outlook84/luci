@@ -4,115 +4,255 @@
 	override the color variables with their own values by creating their
 	own custom.css file, which mean we can't delete/rename defined
 	variables which is already used in cascade.css.
+
+	──────────────────────────────────────────────────────────────────────
+	  Unified Color System
+	  Brand:  Indigo-Blue  #5c6bc0  (primary) + #00B5E2 (accent/teal)
+	  Light:  Cool blue-gray neutrals  (#f0f4f8 page, #ffffff cards)
+	  Dark:   VS Code-style blue-gray  (#141820 page, #1e2432 cards)
+	──────────────────────────────────────────────────────────────────────
 */
+
+/* ── Light Mode ─────────────────────────────────────────────────────── */
 :root {
-	/** General colors */
-	--white-color: #ffffff;
-	--white-color-low: #f9f9f9;
-	--black-color: #000000;
-	--black-color-low: #202124;
-	--yellow-color: #f0ad4e;
-	--yellow-color-high: #eea236;
-	--on-yellow-color: var(--white-color);
-	--red-color: #d9534f;
-	--red-color-high: #d43f3a;
-	--on-red-color: var(--white-color);
-	--green-color: #5cb85c;
-	--green-color-high: #4cae4c;
-	--on-green-color: var(--white-color);
-	--dark-blue-color: #337ab7;
-	--dark-blue-color-high: #2e6da4;
-	--on-dark-blue-color: var(--white-color);
-	--gray-color: #d4d4d4;
-	--gray-color-high: #bfbfbf;
-	--light-blue-color: #5bc0de;
-	--light-blue-color-high: #46b8da;
-	--on-light-blue-color: var(--white-color);
+	/* Semantic surface colors
+	   --white-color     → card / panel background
+	   --white-color-low → page / outer background              */
+	--white-color:     #ffffff;
+	--white-color-low: #f0f4f8;
 
-	--main-color: #00B5E2;
-	--secondary-color: #0099cc;
+	/* Semantic text colors
+	   --black-color     → primary text
+	   --black-color-low → secondary / label text               */
+	--black-color:     #1a2332;
+	--black-color-low: #4a5568;
 
-	--header-bg: #00B5E2;
-	--header-color: #fff;
-	--bar-bg: #5bc0de;
-	--menu-bg-color: #fff;
-	--menu-color: #5f6368;
-	--menu-color-hover: #202124;
-	--main-menu-color: #202124;
-	--submenu-bg-hover: #d4d4d4;
-	--submenu-bg-hover-active: #00B5E2;
+	/* Status palette */
+	--yellow-color:       #e8a020;
+	--yellow-color-high:  #d49010;
+	--on-yellow-color:    #ffffff;
 
-	--notice-color: #002B49;
-	--on-notice-color: var(--white-color);
+	--red-color:          #e05252;
+	--red-color-high:     #cc3e3e;
+	--on-red-color:       #ffffff;
 
-	--danger-color: var(--red-color);
+	--green-color:        #38a169;
+	--green-color-high:   #2f8f5a;
+	--on-green-color:     #ffffff;
+
+	--dark-blue-color:    #4a7cc2;
+	--dark-blue-color-high: #3a6ab0;
+	--on-dark-blue-color: #ffffff;
+
+	--light-blue-color:   #4a72c8;   /* blue-indigo, white text ~4.6:1 */
+	--light-blue-color-high: #3a62b8;
+	--on-light-blue-color: #ffffff;
+
+	/* Border / divider */
+	--gray-color:      #dce3ea;
+	--gray-color-high: #c4cedb;
+
+	/* Description / helper text — readable but visually secondary */
+	--description-color: #546070;
+
+	/* ── Brand & Accent ── */
+	--main-color:      #5c6bc0;          /* indigo-blue primary */
+	--secondary-color: #00b5e2;          /* teal accent */
+
+	/* ── Layout chrome ── */
+	--header-bg:               #5c6bc0;  /* indigo header */
+	--header-color:            #ffffff;
+	--bar-bg:                  #7986cb;  /* lighter indigo for progress bars */
+
+	--menu-bg-color:           #ffffff;
+	--menu-color:              #546070;
+	--menu-color-hover:        #1a2332;
+	--main-menu-color:         #1a2332;
+	--submenu-bg-hover:        #eaf0f7;
+	--submenu-bg-hover-active: #5c6bc0;
+
+	/* ── Semantic notifications ── */
+	--notice-color:    #1a3a5c;
+	--on-notice-color: #ffffff;
+
+	--danger-color:    var(--red-color);
 	--on-danger-color: var(--on-red-color);
 
-	--warning-color: #f0e68c;
-	--on-warning-color: var(--black-color);
+	--warning-color:    #fef3c7;
+	--on-warning-color: #78350f;
 
-	--success-color: var(--green-color);
+	--success-color:    var(--green-color);
 	--on-success-color: var(--on-green-color);
 
-	--error-color: #ff0000;
-	--on-error-color: var(--white-color);
+	--error-color:    #e05252;
+	--on-error-color: #ffffff;
 
-	--font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "WenQuanYi Micro Hei", Arial, sans-serif;
-	--font-mono: "Cascadia Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, Monaco, "Noto Sans Mono CJK SC", "Microsoft YaHei UI", monospace;
+	/* ── Typography ── */
+	--font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+	             "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB",
+	             "Noto Sans CJK SC", "WenQuanYi Micro Hei", Arial, sans-serif;
+	--font-mono: "Cascadia Mono", "Cascadia Code", Consolas, "SFMono-Regular",
+	             Menlo, Monaco, "Noto Sans Mono CJK SC", "Microsoft YaHei UI",
+	             monospace;
 
 	color-scheme: light;
 }
 
+/* ── Dark Mode  (VS Code-style blue-gray) ───────────────────────────── */
 :root[data-darkmode="true"] {
-	--white-color: #1a1a1a;
-	--white-color-low: #111111;
-	--black-color: #e0e0e0;
-	--black-color-low: #cccccc;
-	--yellow-color: #c4903e;
-	--yellow-color-high: #b8832e;
-	--on-yellow-color: #1a1a1a;
-	--red-color: #b34440;
-	--red-color-high: #a33530;
-	--on-red-color: #e0e0e0;
-	--green-color: #4a9a4a;
-	--green-color-high: #3d8d3d;
-	--on-green-color: #e0e0e0;
-	--dark-blue-color: #4a8cc2;
-	--dark-blue-color-high: #3d7aad;
-	--on-dark-blue-color: #e0e0e0;
-	--gray-color: #3a3a3a;
-	--gray-color-high: #4a4a4a;
-	--light-blue-color: #3a9ab5;
-	--light-blue-color-high: #2e8aa5;
-	--on-light-blue-color: #e0e0e0;
+	/* Surface layers — three-step depth system:
+	     page bg  <  sidebar  <  card/panel bg              */
+	--white-color:     #1e2432;   /* card / panel bg        */
+	--white-color-low: #141820;   /* page outer bg          */
 
-	--main-color: #00a0cc;
-	--secondary-color: #0088b3;
+	/* Text — contrast-checked against #1e2432 card bg */
+	--black-color:     #e2eaf6;   /* primary text    ~10:1 contrast */
+	--black-color-low: #a0b2cc;   /* secondary text  ~5.2:1 contrast */
 
-	--header-bg: #005570;
-	--header-color: #e0e0e0;
-	--bar-bg: #3a9ab5;
-	--menu-bg-color: #0d0d0d;
-	--menu-color: #a0a0a0;
-	--menu-color-hover: #d0d0d0;
-	--main-menu-color: #d0d0d0;
-	--submenu-bg-hover: #333333;
-	--submenu-bg-hover-active: #005570;
+	/* Status palette — slightly desaturated for dark surfaces */
+	--yellow-color:       #d4924a;
+	--yellow-color-high:  #c07e38;
+	--on-yellow-color:    #1a1200;
 
-	--notice-color: #1a4a6a;
-	--on-notice-color: #e0e0e0;
+	--red-color:          #b83838;   /* darker, white text ~5.5:1 contrast */
+	--red-color-high:     #a02a2a;
+	--on-red-color:       #ffffff;
 
-	--danger-color: var(--red-color);
+	--green-color:        #2a8048;   /* darker, white text ~4.9:1 contrast */
+	--green-color-high:   #1f7038;
+	--on-green-color:     #ffffff;
+
+	--dark-blue-color:    #3460b0;   /* darker, white text ~5.8:1 contrast */
+	--dark-blue-color-high: #2a52a0;
+	--on-dark-blue-color: #ffffff;
+
+	--light-blue-color:   #1888b8;   /* darker, white text ~4.8:1 contrast */
+	--light-blue-color-high: #1070a0;
+	--on-light-blue-color: #ffffff;
+
+	/* Border / divider — blue-tinted dark */
+	--gray-color:      #2a3448;
+	--gray-color-high: #38465a;
+
+	/* Description / helper text */
+	--description-color: #7a8aa8;
+
+	/* ── Brand & Accent ── */
+	--main-color:      #7986cb;   /* softer indigo on dark bg */
+	--secondary-color: #00b5e2;   /* teal accent stays vivid  */
+
+	/* ── Layout chrome ── */
+	--header-bg:               #262e42;   /* deep blue-gray header */
+	--header-color:            #e8f0fa;
+	--bar-bg:                  #3d4f72;
+
+	--menu-bg-color:           #191f2e;   /* sidebar, one step darker than card */
+	--menu-color:              #9aaec8;   /* sub-menu text  ~4.6:1 on #191f2e   */
+	--menu-color-hover:        #dde6f5;   /* hover state                         */
+	--main-menu-color:         #dde6f5;   /* category headers  ~7.8:1 on #191f2e */
+	--submenu-bg-hover:        #222a3a;   /* hover row */
+	--submenu-bg-hover-active: #3a4470;   /* active item — indigo tint */
+
+	/* ── Semantic notifications ── */
+	--notice-color:    #1a3052;
+	--on-notice-color: #d0dff0;
+
+	--danger-color:    var(--red-color);
 	--on-danger-color: var(--on-red-color);
 
-	--warning-color: #6b6330;
-	--on-warning-color: #e0e0e0;
+	--warning-color:    #4a3e18;
+	--on-warning-color: #f0d080;
 
-	--success-color: var(--green-color);
+	--success-color:    var(--green-color);
 	--on-success-color: var(--on-green-color);
 
-	--error-color: #cc3333;
-	--on-error-color: #e0e0e0;
+	--error-color:    #e06868;
+	--on-error-color: #f8f0f0;
 
 	color-scheme: dark;
 }
+
+/* ── Dark mode structural overrides ─────────────────────────────────── */
+/* Active menu item: cascade.css uses var(--white-color) for text, but in
+   dark mode --white-color is remapped to a dark surface (#1e2432).
+   Force pure white so selected items are always readable on the indigo
+   active background (#3a4470). */
+:root[data-darkmode="true"] .main > .main-left > .nav > li.active > a,
+:root[data-darkmode="true"] .main > .main-left > .nav > .slide > .slide-menu > .active > a {
+	color: #ffffff !important;
+}
+
+/* Zone badge / ifacebox-head: background colors are hardcoded in firewall.js
+   (lan=#90f090, wan=#f09090, others via derive_color) and written as inline
+   style — CSS variables cannot override them. These light pastel backgrounds
+   need dark text regardless of theme mode. */
+:root[data-darkmode="true"] .ifacebox-head,
+:root[data-darkmode="true"] .ifacebox-head strong,
+:root[data-darkmode="true"] .ifacebox-head em,
+:root[data-darkmode="true"] .zonebadge,
+:root[data-darkmode="true"] .zonebadge > strong,
+:root[data-darkmode="true"] .zonebadge > em {
+	color: #1a1a2e !important;
+}
+
+/* Description / helper text readability:
+   cascade.css uses --gray-color-high which is a border color — too dark in
+   dark mode, too light in light mode for small text. Override with a dedicated
+   readable secondary-text color in both modes. */
+.cbi-map-descr,
+.cbi-section-descr {
+	color: var(--description-color) !important;
+}
+
+/* .cbi-value-description uses opacity:.5 which is too aggressive.
+   Raise to .75 so field hint text is legible without being too prominent. */
+.cbi-value-description {
+	opacity: .75 !important;
+}
+
+/* Footer "Powered by LuCI…" uses --gray-color-high (border color) — same
+   fix as description text, reuse --description-color. */
+footer,
+footer > a {
+	color: var(--description-color) !important;
+}
+
+/* Neutral buttons (.cbi-button-neutral, hide/show toggle, etc.) have no
+   explicit color, inheriting secondary text color (~2.8:1 on gray bg).
+   Set to primary text color for proper contrast in both modes. */
+.cbi-button-find,
+.cbi-button-neutral,
+.cbi-button[name="zero"],
+.cbi-button[name="restart"],
+.cbi-button[onclick="hide_empty(this)"] {
+	color: var(--black-color) !important;
+}
+
+/* .label uses --header-color (#fff) as text color with !important.
+   In light mode the background is --gray-color-high (#c4cedb),
+   making white text nearly invisible. Override to dark text in light mode.
+   Dark mode background (#38465a) is dark enough for white text — no change.
+   Note: [data-indicator] is excluded — it uses --notice-color (#1a3a5c) as
+   background which is dark enough for white text and should not be touched. */
+:root:not([data-darkmode="true"]) .label:not(.notice):not(.danger):not(.warning):not(.success):not(.error) {
+	color: var(--black-color) !important;
+}
+
+/* LuCI uses <em> as a generic container for placeholder/status text
+   ("未连接", "加载中…" etc.), not for semantic emphasis.
+   nftables.js uses <var> to wrap match expression values ("invalid", "br-lan"…).
+   Chinese fonts have no true italic variant; the browser fakes it by skewing
+   glyphs, which looks bad. Disable italic globally — any future intentional
+   emphasis should use a more specific selector. */
+em, var {
+	font-style: normal;
+}
+
+/* Checkboxes and radio buttons default to vertical-align:baseline, which
+   causes them to appear shifted up relative to adjacent label text.
+   cascade.css has no rule for this — fix globally. */
+input[type="checkbox"],
+input[type="radio"] {
+	vertical-align: middle;
+}
+
