@@ -1693,9 +1693,9 @@ body:not(.Interfaces) .cbi-rowstyle-2:first-child {
 }
 
 .cbi-progressbar::after {
-	font-family: monospace;
-	font-weight: bold;
-	font-size-adjust: .38;
+	font-family: var(--font-body);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
 	line-height: normal;
 	position: absolute;
 	top: 2px;
@@ -1955,8 +1955,9 @@ td > .ifacebadge,
 }
 
 /* textarea */
+textarea,
 .cbi-input-textarea {
-	font-family: monospace;
+	font-family: var(--font-mono);
 	width: 100%;
 	min-height: 14rem;
 	padding: .8rem;
@@ -1982,7 +1983,7 @@ td > .ifacebadge,
 
 /* config changes */
 .uci-change-list {
-	font-family: monospace;
+	font-family: var(--font-mono);
 }
 
 .uci-change-list ins,
