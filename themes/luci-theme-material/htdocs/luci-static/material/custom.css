@@ -248,6 +248,11 @@ em, var {
 	font-style: normal;
 }
 
+/* Fix loading text fallback to Songti/SimSun caused by font-family: monospace in cascade.css */
+.main > .loading > span {
+	font-family: var(--font-body) !important;
+}
+
 /* Checkboxes and radio buttons default to vertical-align:baseline, which
    causes them to appear shifted up relative to adjacent label text.
    cascade.css has no rule for this — fix globally. */
